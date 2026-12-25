@@ -25,10 +25,10 @@ github.com/rogpeppe/go-internal v1.14.1 h1:UQB4HGPB6osV0SQTLymcB4TgvyWu6ZyliaW0t
 github.com/rogpeppe/go-internal v1.14.1/go.mod h1:MaRKkUm5W0goXpeCfT7UZI6fk/L7L7so1lCWt35ZSgc=
 github.com/storage-lock/go-events v0.0.5 h1:V8R4wYQ0q7KWZ2cfIdgctMhNY8Uiwgt0a1N3Jsq8Dds=
 github.com/storage-lock/go-events v0.0.5/go.mod h1:eJtZJlcZEKJgDDzuLw+rCrdy3vImJZGQ6gsb55OOcZ4=
-github.com/storage-lock/go-mysql-storage v0.0.3 h1:/Iw0Y57SEErzw6kaB/HM2Y8GI3UMuI8JwLzWrs5hrSg=
-github.com/storage-lock/go-mysql-storage v0.0.3/go.mod h1:mK1JKesUtGGz7nltJZJIvP1Rdzt5GBnJBP2iNpPRp9s=
-github.com/storage-lock/go-sql-based-storage v0.0.2 h1:2Wd9QUlg0RE7UcsM8906Q7ugUZdWGUpIdgtoOqp/Fwo=
-github.com/storage-lock/go-sql-based-storage v0.0.2/go.mod h1:agqyZRJnddBQnKsYDRaWt6TIrGo7Obkodlpe0QP2WiU=
+github.com/storage-lock/go-mysql-storage v0.1.1 h1:FrE3b/0K4dbpBI27SjGIDR43znU6+Ev163n0TentRP8=
+github.com/storage-lock/go-mysql-storage v0.1.1/go.mod h1:NRzIP41ZnW1S/rzbF3MazalmeYQz4RM3LAKEsMc/YCE=
+github.com/storage-lock/go-sql-based-storage v0.1.1 h1:ihulhO6oGdP+qo1WAuQtWMGxUp+USldJAediSaSTZsc=
+github.com/storage-lock/go-sql-based-storage v0.1.1/go.mod h1:lk0ZzTRCxQJjkWetEYXNioa96y3jjpbGcjOkbQpfEP8=
 github.com/storage-lock/go-storage v0.1.1 h1:NRput8kY0CnZ0Q/om1rO1nD6WHs6JsV+zGm8tOo0gHM=
 github.com/storage-lock/go-storage v0.1.1/go.mod h1:dadPDy/3aiXNNgGcbqOCZ48Bafo8tHQl3ybhwKZ4I0o=
 github.com/storage-lock/go-storage-events v0.0.6 h1:UM4bITGRrXdlIoCQFEKJAl/F0PMZk1x+eWw4Kj0xB8s=
@@ -37,8 +37,8 @@ github.com/storage-lock/go-storage-lock v0.3.2 h1:KKg1pugEQytAWcon1SfDBBg4c2Glw4
 github.com/storage-lock/go-storage-lock v0.3.2/go.mod h1:LdZizDx1Jc2zVEkhEDMNbcZ767W3cWvKxwWpqfbh6vo=
 github.com/storage-lock/go-storage-lock-factory v0.0.2 h1:EQha+kPfvbgLbfEinuLILE22DTcaTXsX1+7feok2Uck=
 github.com/storage-lock/go-storage-lock-factory v0.0.2/go.mod h1:vg2/LQ5OxpfLRJrUypj1m6sNwtKhzAgfRf3jDXZgakA=
-github.com/storage-lock/go-tidb-storage v0.0.2 h1:+YZmTdmzqTw23G2RsRML6kVr35oXqgTg9CjVitr7540=
-github.com/storage-lock/go-tidb-storage v0.0.2/go.mod h1:X5Khl85/hTZcEwZHbb1mWzFRxN1LffK3cBXDY11Lpsg=
+github.com/storage-lock/go-tidb-storage v0.1.1 h1:Ei41lrxSg1PPGls8scxVz75/3pM4Wdl9bWlO0ErYFO8=
+github.com/storage-lock/go-tidb-storage v0.1.1/go.mod h1:Lr/tHhMfaoVXLYRl9Hqn5BFFyjJI49RBXvEKbuMBfAw=
 github.com/storage-lock/go-utils v0.0.2 h1:pdacTOlD+AHqwWVmDqZLcjKF+7p8TjsmlvZ9bmmkIfE=
 github.com/storage-lock/go-utils v0.0.2/go.mod h1:tx8ATHL7yOC0Nyjpba7hJNk0+QNt2XEnMr8NcGm9Gak=
 github.com/stretchr/testify v1.11.1 h1:7s2iGBzp5EwR7/aIZr8ao5+dra3wiQyKjjFuvgVKu7U=
