@@ -2,6 +2,7 @@ package tidb_locks
 
 import (
 	"context"
+	"fmt"
 	"database/sql"
 	storage_lock "github.com/storage-lock/go-storage-lock"
 	storage_lock_factory "github.com/storage-lock/go-storage-lock-factory"
@@ -31,6 +32,9 @@ func NewTidbLockBySqlDbWithOptions(ctx context.Context, db *sql.DB, options *sto
 }
 
 func GetTidbLockFactoryBySqlDb(ctx context.Context, db *sql.DB) (*storage_lock_factory.StorageLockFactory[*sql.DB], error) {
+	if db == nil {
+		return nil, fmt.Errorf("db can not nil")
+	}
 	return sqlDbStorageLockFactoryBeanFactory.GetOrInit(ctx, db, func(ctx context.Context) (*storage_lock_factory.StorageLockFactory[*sql.DB], error) {
 		connectionManager := tidb_storage.NewTidbConnectionManagerFromSqlDb(db)
 		options := tidb_storage.NewTidbStorageOptions().SetConnectionManager(connectionManager)
